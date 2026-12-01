@@ -65,6 +65,5 @@ The [Releases](https://github.com/unpins/avif/releases) page has standalone bina
 - **Codecs:** AV1 encode via [aom](https://aomedia.googlesource.com/aom/), decode via [dav1d](https://code.videolan.org/videolan/dav1d). Reads/writes PNG, JPEG, and y4m.
 - **`avifenc -a tune=vmaf`** needs `-a vmaf-model-path=<vmaf_v0.6.1.json>`: aom looks for the model in `/usr/local/share/model` otherwise.
 - **Gain maps:** `avifgainmaputil` and `avifenc`'s gain-map-from-JPEG conversion are on (static `libxml2`).
-- **Windows:** mingw.
 - **Not shipped:** the gdk-pixbuf thumbnailer loader (dynamic pixbuf module, not a CLI).
 - **Tests:** libavif's gtest suite runs as part of every build that can execute the result.
